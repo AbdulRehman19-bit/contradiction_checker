@@ -11,3 +11,7 @@ python -m venv .venv && .venv\Scripts\pip install -r requirements.txt && .venv\S
 .venv\Scripts\python -m pytest -q
 ```
 Put survey files in `data/` (git-ignored). All word lists live in `contra/config/*.yaml`.
+
+## Author
+
+Built by [Abdul Rehman](https://portfolio-abdul-rehman.netlify.app), AI engineer and full-stack developer.
